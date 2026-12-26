@@ -7,7 +7,7 @@ Developed by Shaysters, with the assistance of Claude (Anthropic) and Codex (Ope
 to add full text-to-speech support and make the game fully playable for blind users.
 
 Join the Discord to chat, get help or report problems: https://discord.gg/KNDXhztGGK
-Support shaysters on Ko-fi: https://ko-fi.com/shaysters
+Support shaysters on Patreon: https://patreon.com/ShayMods626
 
 Supported screen readers:
   Windows: NVDA, JAWS and other screen readers (via Prism),
