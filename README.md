@@ -5,7 +5,7 @@ Brilliant Shadows Accessibility is a mod that makes Brilliant Shadows - Part One
 On Windows it works with NVDA, JAWS and other screen readers, and falls back to Windows' built-in voices if no screen reader is running. On Linux it speaks through Orca (via speech-dispatcher). You play with the keyboard.
 
 - Join the Discord to chat, get help or report problems: <https://discord.gg/KNDXhztGGK>
-- Support shaysters on Ko-fi: <https://ko-fi.com/shaysters>
+- Support shaysters on Patreon: <https://patreon.com/ShayMods626>
 
 Version 1.1.2. See [CHANGELOG.md](CHANGELOG.md) for what has changed.
 
