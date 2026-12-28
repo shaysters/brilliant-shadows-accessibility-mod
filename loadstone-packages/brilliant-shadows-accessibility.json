@@ -12,7 +12,10 @@
   "distributions": {
     "steam": "supported",
     "itch": "untested",
-    "standalone": "untested"
+    "standalone": "untested",
+    "epic": "untested",
+    "gog": "untested",
+    "gamepass": "untested"
   },
   "channels": {
     "stable": {

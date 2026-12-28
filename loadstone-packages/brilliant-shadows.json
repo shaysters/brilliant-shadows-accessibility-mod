@@ -8,6 +8,10 @@
       "appId": 409920,
       "dirName": "Brilliant Shadows"
     },
+    "standalone": {
+      "searchDownloads": true,
+      "searchStores": true
+    },
     "markers": [
       "Brilliant Shadows.exe"
     ]

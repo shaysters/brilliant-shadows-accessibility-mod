@@ -1,5 +1,9 @@
 # Changelog
 
+## Installer update, 2026-12-28
+
+- The installer now finds the game by itself from any store: Steam, the itch app, Epic, GOG, the Xbox app and others, and copies unpacked in Downloads, Desktop, Documents or a folder called Games. If you already have the installer, it offers to update itself the next time you run it. The mod itself hasn't changed.
+
 ## 1.1.2
 
 - Added: when the main menu has been read, the mod tells you if a newer version is out. Run the installer to update. r repeats the message until the story starts.
