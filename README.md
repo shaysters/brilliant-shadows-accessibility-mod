@@ -90,7 +90,13 @@ Notes:
 
 ## Settings
 
-Press F1 in the story or in any menu. Up and Down choose a setting, Left, Right or Enter change it, and Escape closes the list. Settings are saved automatically.
+Press F1 in the story or in any menu to open the settings.
+
+- Up and Down: choose a setting.
+- Left, Right or Enter: change it.
+- Escape: close the list.
+
+Settings are saved automatically.
 
 - **Read voice acted lines** (off by default): when off, lines that have voice acting aren't read, so the screen reader doesn't talk over the actors.
 - **Speech output**: says whether Prism found NVDA, JAWS or another screen reader, or is using Windows' voice.
